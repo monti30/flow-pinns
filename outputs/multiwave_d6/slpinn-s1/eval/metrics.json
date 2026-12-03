@@ -1,0 +1,15 @@
+{
+ "problem": "multiwave_3d",
+ "family": "multiwave",
+ "model": "symplectic",
+ "residual": "vector",
+ "iters": 20000,
+ "final_rel_l2": 0.6010288474410734,
+ "final_rel_l2_se": 0.010788204625342397,
+ "max_rel_l2": 0.9133952402151259,
+ "mean_rel_l2": 0.28147082168630727,
+ "t_cross_5pct": 4.100142356533683,
+ "t_cross_10pct": 4.922993141402095,
+ "n_params": 4109160,
+ "train_seconds": 3067.1653378009796
+}

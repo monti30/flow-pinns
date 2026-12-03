@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+outputs/references/
+outputs/high_dimension/points_d*.pt
+outputs/separable_d6/pendulum_1d.pt
+outputs/*/*-test/

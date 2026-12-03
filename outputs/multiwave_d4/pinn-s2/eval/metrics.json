@@ -1,0 +1,15 @@
+{
+ "problem": "multiwave_2d",
+ "family": "multiwave",
+ "model": "vanilla",
+ "residual": "scalar",
+ "iters": 20000,
+ "final_rel_l2": 1.0073132709756953,
+ "final_rel_l2_se": 0.00011178863880589588,
+ "max_rel_l2": 1.014453792189362,
+ "mean_rel_l2": 0.8632189064124832,
+ "t_cross_5pct": 0.146579620719244,
+ "t_cross_10pct": 0.293159241438488,
+ "n_params": 265473,
+ "train_seconds": 634.2409896850586
+}
